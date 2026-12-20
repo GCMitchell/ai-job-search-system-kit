@@ -1,0 +1,332 @@
+BOARD STARTING POINTS - INVENTED EXAMPLE
+========================================
+
+Everything in this file is invented: the person, the employers, the
+postings, the dates, and the decisions. It shows the shape a filled
+starting config and first job-list seed take. The screen shown
+(search mode, characteristics, refusals, limits, factor ranking) is
+dataset-seeded - part of the dataset started in the dataset
+interview, recorded in the config's search section. The board reads
+that screen and reconciles only gaps screening hits, writing answers
+back into the dataset/config home; it stores no standalone copy of
+the criteria. Copy the shape, never the contents. No example text
+may survive into a live record. Every record below carries its
+provenance markers - source, verification rung, decision source,
+date, and channel - because a record without them cannot be audited.
+
+Invented person: James Okafor (invented), customer service manager
+looking for work leading a named service team, with authority over
+hiring, coaching, and scheduling.
+
+SAFETY AND ROUTING SHAPE (invented state)
+-----------------------------------------
+
+safety form: verified (invented example state)
+  One label set only: not-run / unverified / overridden / verified.
+  Main created config.yaml with proposed defaults and rendered
+  agreement.md; the defaults are unverified, not accepted. The board
+  side chat calls that out at entry and at every look at the config
+  and proceeds warn-and-record. Browsing employers' public pages happens
+  only under an explicit go for a named sweep - sources, cap, and
+  purpose named, go recorded with date and scope; the proposed
+  defaults authorize nothing. External actions beyond that browsing
+  need their own explicit go first. The person talks
+  directly in the board side chat for triage and ruling; decisions,
+  checkpoints, state.md updates, and verification return to main,
+  and main's brief names that split.
+
+WHAT THE PERSON IS LOOKING FOR (invented example)
+--------------------------------------------------
+
+search_mode: both (invented)
+  Titles are discovery seeds. Characteristics are screening law.
+  A right title with the wrong work is a Don't apply. An unfamiliar
+  title with the right work is exactly what the system exists to catch.
+
+title_seeds (invented examples):
+  - Customer Experience Manager
+  - Service Operations Manager
+  - Customer Service Manager
+
+title_seeds_out (invented examples):
+  - Call Center Supervisor, overnight
+  - Sales Support Representative
+  Discovery skips these titles; they have burned the person before.
+  In both/fit mode a seeds-out title on a posting is a flag to read
+  carefully, not an automatic screen-out - characteristics decide -
+  unless the person rules the title hard-out. (Titles-only with the
+  characteristics screen ruled-none, and fit-only with title_seeds
+  ruled none, are complete forms, not gaps.)
+
+CHARACTERISTICS - ONE SCREEN (invented example)
+-----------------------------------------------
+
+No named role buckets. Pre-sorting roles into shapes already
+imagined biases discovery toward those shapes and misses postings
+that fit the person under unimagined shapes. One screen, sharpened
+by decision reasons over time - a screen change always needs the
+person's ruling on the exact line; reasons are evidence, never a
+silent rewrite. A line the assistant inferred from a story is
+labeled inferred-unconfirmed and read back as a question; until the
+person confirms it, it is never screening law.
+
+  screen_for:
+    - Owns a named service team end to end: hiring, coaching,
+      scheduling, and quality standards
+    - Decisions about priorities and standards sit in the seat
+    - A real team of 25 to 60 does the work
+    - Success is measured by first-call resolution, satisfaction,
+      and turnover, not handle time alone
+    - Mandate to set coaching and quality standards other teams
+      actually follow
+    - Work crosses team boundaries and the seat can convene owners
+    - Evidence of coaching that changed results, not only reporting
+  screen_out:
+    - Metrics-monitoring only, no authority to fix causes
+    - Influence-by-persuasion only, no mandate
+    - Audit-only seat with no power to change the process
+    - Slide production for committees that never decide
+    - Compliance paperwork as the whole job
+    - [refusal, hard] Permanent overnight-shift management is the job
+    - [refusal, hard] Roles whose core is selling
+    - [refusal, hard] Unpaid trial projects as a condition of applying
+    - [refusal, hard] Work that requires claiming experience the
+      person does not have
+
+REFUSALS (invented example)
+---------------------------
+
+Hard refusals are stored once, as tagged screen_out lines above -
+never duplicated as a second refusals-list truth. They screen
+before fit judgment, in the hard-filter order: deadline/closure,
+geography/pattern/relocation/travel, hard refusals, ruled pay
+floor, hard bars - then characteristics fit, then factor trades.
+A posting matching both screen_for and a hard screen_out line is a
+Don't apply on the hard line unless the person rules a
+posting-level exception. Refusals the person marks as strong
+preferences instead weigh in the factor trade; none in this
+invented example.
+
+GEOGRAPHY, PATTERN, TRAVEL, PAY (invented example)
+--------------------------------------------------
+
+Every limit is value + unit + basis, or not-yet-ruled.
+geography: metro Atlanta (invented)
+commute_limit: 60 minutes, weekday departure 06:30, by car (invented)
+workplace_pattern: hybrid preferred; on-site considered inside the
+  commute limit; fully remote considered for a strong fit (invented)
+travel: up to 4 nights per month; more needs a specific reason
+  (invented)
+relocation: no (invented)
+pay_floor: "not-yet-ruled: revisit at first Apply ruling or first sweep/clear-out (invented trigger)"
+pay_target: "not-yet-ruled: revisit at first Apply ruling or first sweep/clear-out (invented trigger)"
+  Screening notes the unruled floor on every decision it touches.
+  It never invents one. Revisit trigger: the first Apply ruling or
+  the first sweep/clear-out, whichever comes first. When ruled,
+  pay carries value + currency + period + basis (base salary per
+  year, or total compensation per year - the person says which).
+
+DISCOVERY SOURCES CHOSEN (invented example)
+------------------------------------------
+
+Chosen from the starter menu, not a blank question, and recorded
+in sources.md under the records location (shape in
+shared/templates.md; config discovery_sources points at it, never
+a second truth). Source additions, retirements, and yield are
+recorded there with dates and reasons; liked means ruled Apply.
+  - Target employers' own career pages (invented shortlist kept
+    with the person's records, not in this example)
+  - Employers with a work location inside the commute zone
+  - Fully remote roles in the field
+  - Alerts the person already receives, read as delivered; their
+    postings are leads until ladder evidence exists. Reading an
+    alert is not scraping; employer public pages are browsed at a
+    human pace within site terms; no unattended scraping, no
+    credential sharing.
+
+Not chosen yet:
+  - Professional association boards (revisit if the first sweep
+    is thin)
+
+FACTOR RANKING (invented example)
+--------------------------------
+
+One vocabulary everywhere - commute, pay, seniority match,
+substance, mandate/authority fit - ranked in conversation, kept
+as screening language, not scores. Ties and partial rankings are
+valid; unranked means unranked.
+  1. Substance of the work
+  2. Mandate/authority fit
+  3. Commute
+  4. Pay (tied with seniority match in this invented example)
+  4. Seniority match
+
+Meaning, in the invented person's words: "A slightly smaller title
+with a real team beats a bigger title where I only watch metrics.
+I will trade pay for commute only within reason, and I have not
+ruled the floor yet."
+
+FIRST SWEEP (invented example)
+------------------------------
+
+first_sweep_cap: 15 candidates the person will rule on
+  (invented). The cap counts ruling-ready candidates;
+  scanning stops the moment that many are collected, sources not yet
+  scanned are listed as unswept in state.md, and duplicates,
+  leads, and hard-filter failures are tallied separately and do
+  not consume the cap. Verify each candidate by the ladder -
+  employer site exact requisition (rung 1), alternate employer
+  surface (rung 2), person-supplied employer/recruiter evidence
+  with provenance and original date (rung 3). Aggregator copies
+  are lead-status records, decision null, never Apply until rung
+  2/3 evidence exists; pasted aggregator copy stays aggregator,
+  channel never upgrades source. Coverage grows later; do not
+  flood the start. A sweep yielding fewer than the cap because
+  sources ran dry is thin: labeled thin with the unswept list and
+  a revisit trigger, not a failure. If nothing earns an Apply,
+  the no-Apply result is written in state.md: swept, unswept,
+  why, dated revisit, dated people steps.
+
+EXAMPLE DECISION RECORDS (all invented)
+---------------------------------------
+
+Decisions are append-only: a changed ruling is a new dated entry,
+the latest governs, earlier entries are never overwritten. Record
+IDs are never reused. Counts report open Apply / Don't apply /
+not-yet with leads on their own line; closed is never presented
+with open.
+
+Record 1 - Apply, verified rung 1, worked fields (invented; full shape in shared/templates/board-record.md)
+  id: magnolia-home-services-customer-experience-manager-4821 (invented)
+  employer: Magnolia Home Services (invented employer)
+  title: Customer Experience Manager (invented posting)
+  requisition_id: "4821" (invented)
+  url: https://careers.example-magnolia-home-services.com/jobs/4821 (invented)
+  locations: [{location: "Atlanta office (invented)", pinned_application_location: true}]
+  workplace_pattern: hybrid (invented)
+  degree_required: {level: "none", escape: null, quote: "requirements read in full; no degree line stated (invented)", read_date: "2026-09-14"}
+  commute_minutes: 48 (invented)
+  commute_basis: "Mon 07:30, by car" (invented)
+  compensation: null (no band published or read yet; invented state)
+  deadline: "unknown" (not yet found; invented state)
+  date_found: "2026-09-10" (invented date)
+  status: open (invented)
+  closure_evidence: null
+  decision: apply (invented)
+  decision_source: "Person, 2026-09-14, in chat" (invented)
+  decision_date: "2026-09-14" (invented date)
+  awaiting_since: null
+  source: employer careers page sweep (invented)
+  decision_notes: "Owns a named team of 40; hiring, coaching, and
+    scheduling decisions sit in the seat. That is the screen, met
+    point by point. Pay band not posted; floor still not-yet-ruled,
+    noted."
+    (invented reason, in the person's words)
+  priority: null
+  interview_gate: null
+  exemption: null
+  submission: "not-started" (invented)
+  send_or_defer: null
+  assembly_started_date: null
+  follow_up: null
+  verification_status: "verified on employer site, 2026-09-14" (invented date)
+  evidence_rung: 1
+  original_source: employer site
+  verification_evidence: employer careers page, requisition 4821,
+    read live 2026-09-14 (invented)
+  verification_gap: null
+  last_failed_read: null
+  import_privacy: null
+  Next step: tailor toward a sendable application; sending is the
+    person's call.
+
+Record 2 - Don't apply, verified rung 1 (invented)
+  Employer: Copperline Warranty Group (invented employer)
+  Title as posted: Call Center Director (invented posting)
+  Location pinned: Atlanta office (invented), on-site, overnight
+  Source: employer's own career page, verified live 2026-09-14,
+    rung 1 (invented date)
+  Decision: Don't apply (invented)
+  Decision source: person, 2026-09-14, in chat (invented)
+  Reason, in the person's words: "Right industry, wrong job. The
+    work is permanent overnight-shift management, screened out as a
+    hard refusal, with metrics authority only. No authority to fix
+    causes." (invented)
+  Note: kept on the list forever as calibration data. If it
+    resurfaces, the reason ends the argument in seconds. An
+    imported Don't apply would instead carry verification_status
+    imported-unverified with its imported reason, or reason
+    unknown, never invented.
+
+Record 3 - Lead, aggregator-only, decision null (invented)
+  Employer: Aster Home Services (invented employer)
+  Title as posted: Service Quality Lead (invented)
+  Location as copied: remote, monthly on-site days (invented;
+    aggregator copy, unverified)
+  Source: alert the person already receives; original_source
+    aggregator (invented state)
+  Status: lead. Decision: null - a lead can never be Apply,
+    provisional or otherwise, until rung 2/3 evidence exists.
+  verification_status: lead - aggregator-only, unverified
+  evidence_rung: null
+  verification_gap: live status, deadline, location, full text -
+    all unverified until employer evidence is read
+  Next step: read the employer's own site (rung 1) or an alternate
+    employer surface (rung 2); if neither yields it, ask the
+    person for employer/recruiter material (rung 3), then stop.
+    Leads are surfaced oldest-first at every refresh and get
+    evidence, a new revisit date, or a recorded disposition -
+    never a silent promotion. Not-yet is different: rung 2/3 or
+    better evidence exists and a ruling waits on a named fact.
+
+Record 4 - Provisional Apply, rung 3 partial evidence (invented)
+  Employer: Northgate Utilities (invented employer)
+  Title as posted: Customer Service Manager (invented posting)
+  Location pinned: Atlanta (invented), hybrid
+  Source: recruiter email supplied by the person; original_source
+    recruiter; original date of the email 2026-09-12, supplied
+    2026-09-14 (invented dates - rung 3 carries the original
+    date, not the date it was pasted)
+  verification_status: unverified (rung 3 partial evidence)
+  evidence_rung: 3
+  verification_gap: deadline and pay band not in the email; live
+    status on the employer site unconfirmed
+  Decision: Apply, provisional (invented)
+  Decision source: person, 2026-09-14, in chat (invented)
+  Reason, in the person's words: "Owns coaching and quality
+    standards for a named service team, mandate in the seat.
+    Provisional until the employer posting confirms deadline and
+    band."
+    (invented)
+  Next step: re-verify by the ladder before any application built
+    on it proceeds to sendable. If re-verification can no longer
+    confirm a fact the Apply depended on, the decision drops to
+    not-yet, appended to history, and the person is notified the
+    same day. Closure, if it comes, needs an explicit employer
+    closed statement on rung 1, 2, or 3, quoted with date and
+    source; the same requisition reopening reopens this record
+    with decision reset to not-yet and history retained.
+
+MISSED-SOURCE NOTE (invented example)
+-------------------------------------
+
+After the first sweep (invented): every candidate came from target
+employers and alerts. No public-sector or association source was
+swept, so a whole distribution of employers was invisible, and the
+sweep is recorded thin with association boards listed unswept.
+The system flags the gap, asks whether to add one association
+board as a permanent channel, and records the person's ruling in
+sources.md with date and reason. Reach expands by decision, not
+by accident - that is the self-improvement loop.
+
+END OF INVENTED EXAMPLE
+-----------------------
+
+Shape only. The live version holds the person's own titles,
+characteristics, refusals, and limits in the dataset/config home
+(seeded by the dataset interview, reconciled by the board), with
+sources in sources.md and decisions on the job list, in their
+words, and real employers verified on their own sites.
+
+---
+Part of the job search system kit by Graham Mitchell (AI-assisted), December 2026. Covered under CC BY-NC 4.0.

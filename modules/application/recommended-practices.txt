@@ -1,0 +1,182 @@
+RECOMMENDED PRACTICES - ADOPT OR THROW AWAY
+===========================================
+
+These are practices encoded over time in the original build: the
+rules of thumb that survived contact with real applications, real
+scrubs, and real readers. They split in two, and the split matters:
+
+PART A - HARD TRUTH RULES. Not adopt-or-throw-away. No preference,
+deadline, or waiver overrides them; a line that breaks one comes
+out or is corrected, or the build stops. (Practices 10-14, plus:
+nothing with DRAFT status in the fact file ships - status field in
+shared/templates.md - and no invented example text from this kit
+survives into a live application.)
+
+PART B - PREFERENCES. Adopt them, adapt them, or discard them.
+They start PROPOSED-ON for the first assembly - applied so the
+person has something real to react to - and are ruled at the
+first scrub, each practice actually used: adopted, adapted, or
+discarded, recorded with scope (this posting only or standing,
+confirm-then-record for standing) and date in the Preferences
+section of the seed fact-file.md, the one preferences home
+(schema in shared/templates.md). Silence at the scrub is NOT
+adoption: an unruled practice stays proposed, is named again at
+the next final review, and never hardens into a standing rule by
+nobody objecting. A practice thrown away on purpose is fine. A
+practice nobody decided about, applied inconsistently, is how
+resumes drift.
+
+Each practice carries a one-line why. If the why does not hold for
+the person or the posting, the practice does not apply. Mechanics
+(caps, date forms, contact-none forms, and the rest) live in
+modules/application/resume-template.md; this file carries the
+practice and points there, never a second copy of the rule.
+
+PART B - PREFERENCES: STRUCTURE
+------------------------------
+
+1. Subtitle directly under the contact line.
+   Line order: name, contact line, then one positioning line in
+   the posting's language. (Contact elements may be none and are
+   then omitted with their separators; the city/state shown is
+   the pinned application location from the job record - forms in
+   resume-template.md.)
+   Why: it is read first in the body and frames everything after
+   it; titles alone undersell or misdescribe the work.
+
+2. Functional role line under the actual title.
+   Official title stays exact; one line under it says what the job
+   actually was.
+   Why: internal titles tell an outside reader nothing about scope;
+   the translation line lets evidence be weighed correctly.
+
+3. Roles reverse-chronological; bullets relevance-ordered.
+   Proposed default, flagged as the person's call at first scrub:
+   roles print most recent first (dates are the factual spine),
+   relevance decides space, bullet count, and bullet order within
+   each role. Relevance-ordered roles is the alternative; ruling
+   either way is recorded in Preferences, silence adopts neither.
+   Date forms (month-year, Present, gaps shown honestly, same
+   employer titles each dated) are in resume-template.md.
+   Why: readers decide early and read the rest as confirmation,
+   and the auditor reads chronology for consistency.
+
+4. Highlights one line each.
+   Three to five (cap five; fewer attested proof points means
+   fewer highlights), each standing alone, none wrapping in the
+   rendered PDF at final font and margins - wrapping is measured
+   there, never in source markup.
+   Why: highlights serve the thirty-second skim; a wrapped
+   highlight is a paragraph wearing a bullet.
+
+5. Do not repeat the summary in the highlights.
+   Summary makes the claim; highlights carry different evidence.
+   Why: repetition wastes the reader's attention and signals a
+   thin record padded out.
+
+6. Experience bullets two to three lines, rendered.
+   Shorter is a fragment; longer is a paragraph nobody finishes.
+   Bullets per role and roles listed carry no fixed cap;
+   relevance and the assembly-rules page limit govern. The caps
+   that bind: summary five lines, highlights five, bullets two
+   to three lines (resume-template.md).
+   Why: the bullet is the unit of evidence; keep it skimmable and
+   complete at the same time.
+
+7. Cut or bulk to remove small hangs.
+   No dangling short lines or orphaned fragments at line or page
+   ends; trim the bullet or add the missing substance. Bulking
+   uses attested material only - substance the dataset holds, or
+   new substance attested entry by entry; there is no bulk
+   attestation and no bulk approval of DRAFT entries.
+   Why: hangs look like carelessness and break the reader's scan
+   exactly where the eye lands.
+
+PART B - PREFERENCES: EVIDENCE
+------------------------------
+
+8. Action verbs start bullets.
+   What the person did, not what happened near them.
+   Why: readers scan for agency; passive bullets read as
+   attendance, not ownership.
+
+9. Numbers in about two-thirds of bullets.
+   Scale, savings, time, error rate, headcount - each with a basis
+   the person can state in the room. Denominator: the Experience
+   bullets in this assembly, recorded as numbered/total in the
+   build brief. Small-n: under six bullets the ratio is guidance,
+   not a quota. The unnumbered third is work that resists counting.
+   Why: numbers make claims checkable; forcing one onto every
+   bullet produces invented precision that collapses under a
+   probing question.
+
+PART A - HARD TRUTH RULES
+-------------------------
+
+10. No invented metrics, ever.
+    A figure without a basis does not ship, however good it looks.
+    Why: one collapsed number costs credit for every true line
+    around it.
+
+11. Defensibility before keywords.
+    Every claim survives "Tell me about this" before it earns its
+    place for matching a posting's vocabulary.
+    Why: interviewers probe exactly where resumes stretch.
+
+12. Facts spine consistent across applications.
+    Titles, dates, employers, scope identical everywhere; order,
+    emphasis, and selection vary per posting.
+    Why: tailoring is expected, inconsistent facts read as
+    dishonesty even when they started as carelessness.
+
+13. Tailor emphasis, never facts.
+    The same true record, angled for the reader in front of you.
+    Why: emphasis is the person's to choose; facts are the
+    auditor's to check.
+
+14. Concede gaps cleanly.
+    Where the posting asks for something the person does not have,
+    silence in the application plus a straight answer if asked.
+    Why: a euphemism invites the probe; a concession ends it.
+
+PART B - PREFERENCES: READERS AND LENGTH
+----------------------------------------
+
+15. Write for four readers at once.
+    Screener, recruiter, hiring manager, auditor - defined once
+    in modules/application/prompt.md; this file names them and
+    points there. Skills listed are demonstrated by a bullet or
+    attested at a level, marked as such in the build brief;
+    credentials are revisited at every assembly before printing
+    (forms in resume-template.md).
+    Why: a line that serves one reader by failing another is a
+    liability wearing a costume.
+
+16. Length ends where the evidence ends.
+    No objective statement, no references block, no padding.
+    No photograph and no full home address by default; either
+    override (posting requirement, country norm, the person's
+    ruling) is recorded in Preferences with scope and date
+    before it prints.
+    Why: every line competes with the evidence; padding tells the
+    hiring manager the person does not know what matters.
+
+RECORDING CHOICES
+-----------------
+
+When a practice is adopted, adapted, or thrown away, record the
+ruling - status, scope (this posting only or standing,
+confirm-then-record for standing), date, and if the person said
+why, the why - in the Preferences section of the seed
+fact-file.md, the one preferences home. Unruled practices stay
+proposed-on and are named at the next final review; silence is
+not adoption. Deletions during a scrub are rulings too: harvest
+them immediately with scope and date, and never re-present
+deleted text as if the ruling never happened; deleted text
+returns only by explicit reinstatement, recorded with date and
+scope superseding the deletion. The packager gets smarter the
+same way the screen does - through the person's interaction,
+recorded.
+
+---
+Part of the job search system kit by Graham Mitchell (AI-assisted), December 2026. Covered under CC BY-NC 4.0.
