@@ -104,4 +104,4 @@ Download the repository as a ZIP, unzip it, and upload all the files keeping the
 
 ---
 
-Part of the job search system kit by Graham Mitchell (AI-assisted), December 2026. Covered under CC BY-NC 4.0.
+Part of the job search system kit by Graham Mitchell (AI-assisted), December 2026. Copyright (c) 2026 Graham Mitchell. Covered under CC BY-NC 4.0.
